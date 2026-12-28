@@ -1,24 +1,18 @@
-(b)log — site + private editor
+(b)log — public site and private visual editor
 
-PUBLIC SITE
-Upload only these files to the root of your GitHub Pages repository:
-index.html
-all.html
-entry.html
-style.css
-app.js
-entries.json
+PUBLIC FILES TO UPLOAD TO GITHUB:
+index.html, all.html, entry.html, style.css, app.js, entries.json
 
-PRIVATE EDITOR
-Keep admin.html, admin.css, and admin.js on your Mac. Do NOT upload them to the public GitHub repository.
-To use the editor, open admin.html in a desktop browser. If the browser blocks loading entries.json when opening the file directly, start a local server from this folder:
-  python3 -m http.server 8000
-Then open:
-  http://localhost:8000/admin.html
+PRIVATE EDITOR FILES — KEEP THESE ON YOUR MAC, DO NOT UPLOAD:
+admin.html, admin-archive.html, admin-entry.html, editor.css, editor-home.js, editor-entry.js, Open-Editor.command
 
-The editor saves its working copy in this browser's local storage. Use Import entries.json to load the public data, and Export entries.json to download the updated public data when finished.
-Upload the exported entries.json to GitHub along with any image files you choose to store in the repository.
+To use the editor:
+1. Keep all files together in one folder on your Mac.
+2. Double-click Open-Editor.command (approve opening if macOS asks).
+3. Open http://localhost:8000/admin.html
+4. Hover a poster and click Edit to quickly change its finish date.
+5. Click a poster to open its canvas editor. Add text, images, or color blocks. Drag blocks to move them; drag the small bottom-right handle to resize.
+6. Press Save. On the editor home page, use Save / Export to download entries.json.
+7. Upload the exported entries.json to the GitHub repository and commit to main.
 
-ENTRY DATA
-Each entry supports title, image, startDate, finishDate, dateLabel, and blocks.
-Blocks can be text, image, or color. Width and height accept CSS sizes such as 320px, 40%, or auto.
+The private editor stores its working copy in this browser's local storage. Keep the original entries.json as a backup.
