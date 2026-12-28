@@ -3,79 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A personal catalogue of films, books, games and music.">
-  <title>catalogue</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#f3f2ee">
+  <title></title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="topbar">
-    <a class="wordmark" href="./" aria-label="Catalogue home">catalogue<span>.</span></a>
-    <nav class="main-nav" aria-label="Categories">
-      <button class="nav-link active" data-filter="all">All</button>
-      <button class="nav-link" data-filter="film">Films</button>
-      <button class="nav-link" data-filter="book">Books</button>
-      <button class="nav-link" data-filter="game">Games</button>
-      <button class="nav-link" data-filter="music">Music</button>
-    </nav>
-    <div class="top-actions">
-      <button class="icon-button" id="theme-toggle" aria-label="Toggle light and dark theme" title="Toggle theme">
-        <span id="theme-icon">☾</span>
-      </button>
-      <button class="icon-button search-toggle" id="search-toggle" aria-label="Search" title="Search">⌕</button>
-    </div>
-  </header>
-
-  <main>
-    <section class="intro">
-      <div>
-        <p class="eyebrow" id="intro-eyebrow">A PERSONAL INDEX</p>
-        <h1 id="intro-title">A catalogue of things<br class="desktop-break"> seen, read, played & heard.</h1>
-      </div>
-      <div class="intro-meta"><span id="item-count">—</span><span>ENTRIES</span></div>
-    </section>
-
-    <section class="search-panel" id="search-panel" hidden>
-      <input id="search-input" type="search" placeholder="Search titles, creators, notes…" autocomplete="off">
-      <button id="clear-search" class="text-button">Clear</button>
-    </section>
-
-    <div class="content" id="catalogue-content">
-      <section class="shelf-section" data-section="film">
-        <div class="section-heading"><div><p class="eyebrow">MOVING IMAGE</p><h2>Films</h2></div><span class="section-count" id="count-film"></span></div>
-        <div class="shelf-wrap"><button class="shelf-arrow left" aria-label="Scroll films left">←</button><div class="shelf" id="shelf-film"></div><button class="shelf-arrow right" aria-label="Scroll films right">→</button></div>
-      </section>
-      <section class="shelf-section" data-section="book">
-        <div class="section-heading"><div><p class="eyebrow">PRINTED MATTER</p><h2>Books</h2></div><span class="section-count" id="count-book"></span></div>
-        <div class="shelf-wrap"><button class="shelf-arrow left" aria-label="Scroll books left">←</button><div class="shelf" id="shelf-book"></div><button class="shelf-arrow right" aria-label="Scroll books right">→</button></div>
-      </section>
-      <section class="shelf-section" data-section="game">
-        <div class="section-heading"><div><p class="eyebrow">INTERACTIVE</p><h2>Games</h2></div><span class="section-count" id="count-game"></span></div>
-        <div class="shelf-wrap"><button class="shelf-arrow left" aria-label="Scroll games left">←</button><div class="shelf" id="shelf-game"></div><button class="shelf-arrow right" aria-label="Scroll games right">→</button></div>
-      </section>
-      <section class="shelf-section" data-section="music">
-        <div class="section-heading"><div><p class="eyebrow">SOUND</p><h2>Music</h2></div><span class="section-count" id="count-music"></span></div>
-        <div class="shelf-wrap"><button class="shelf-arrow left" aria-label="Scroll music left">←</button><div class="shelf" id="shelf-music"></div><button class="shelf-arrow right" aria-label="Scroll music right">→</button></div>
-      </section>
-    </div>
-    <div class="empty-state" id="empty-state" hidden><p class="eyebrow">NOTHING HERE YET</p><h2>A little room to grow.</h2><p>Entries you add to the catalogue will appear here.</p></div>
+<body class="home">
+  <main class="home-stage">
+    <section class="recent" id="recent" aria-label="Recent entries"></section>
+    <a class="east" href="all.html" aria-label="All entries" title="All entries">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
+    </a>
   </main>
-
-  <footer><span>CATALOGUE — PERSONAL MEDIA INDEX</span><span id="footer-year"></span></footer>
-
-  <div class="modal-backdrop" id="detail-modal" hidden>
-    <article class="detail-card" role="dialog" aria-modal="true" aria-labelledby="detail-title">
-      <button class="modal-close" id="modal-close" aria-label="Close">×</button>
-      <div class="detail-art" id="detail-art"></div>
-      <div class="detail-copy">
-        <p class="eyebrow" id="detail-category"></p>
-        <h2 id="detail-title"></h2>
-        <p class="detail-creator" id="detail-creator"></p>
-        <div class="detail-rule"></div>
-        <dl class="detail-meta" id="detail-meta"></dl>
-        <p class="detail-notes" id="detail-notes"></p>
-      </div>
-    </article>
-  </div>
   <script src="app.js"></script>
 </body>
 </html>
