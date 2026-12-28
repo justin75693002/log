@@ -1,26 +1,50 @@
 [
   {
+    "id": "blood-meridian",
     "title": "Blood Meridian",
     "date": "2026-12-27",
-    "dateLabel": "December 27th 2026",
-    "image": "https://target.scene7.com/is/image/Target/GUEST_c4250ef2-2509-437e-ad90-b68e71582f73"
+    "dateLabel": "december 27th, 2026",
+    "image": "https://target.scene7.com/is/image/Target/GUEST_c4250ef2-2509-437e-ad90-b68e71582f73",
+    "colors": [],
+    "notes": "",
+    "startDate": "2026-12-24",
+    "finishDate": "2026-12-27",
+    "blocks": []
   },
   {
+    "id": "prometheus-2012",
     "title": "Prometheus (2012)",
     "date": "",
     "dateLabel": "",
-    "image": "https://www.scified.com/media/prometheusofficialposter.jpg"
+    "image": "https://www.scified.com/media/prometheusofficialposter.jpg",
+    "colors": [],
+    "notes": "",
+    "startDate": "",
+    "finishDate": "",
+    "blocks": []
   },
   {
+    "id": "armored-core-vi",
     "title": "Armored Core VI: Fires of Rubicon",
     "date": "",
     "dateLabel": "",
-    "image": "https://m.media-amazon.com/images/M/MV5BNmU0ZjQxNmQtM2JiMS00M2RiLTkxMTAtNWYyM2VmMDhmMGEwXkEyXkFqcGc%40._V1_.jpg"
+    "image": "https://m.media-amazon.com/images/M/MV5BNmU0ZjQxNmQtM2JiMS00M2RiLTkxMTAtNWYyM2VmMDhmMGEwXkEyXkFqcGc%40._V1_.jpg",
+    "colors": [],
+    "notes": "",
+    "startDate": "",
+    "finishDate": "",
+    "blocks": []
   },
   {
+    "id": "gta-vi",
     "title": "Grand Theft Auto VI",
     "date": "",
     "dateLabel": "",
-    "image": "https://m.media-amazon.com/images/M/MV5BOWIzN2FhZDYtZGRhMS00ZGZjLTk0NDctZDM4NmJhZjg0NDc3XkEyXkFqcGc%40._V1_.jpg"
+    "image": "https://m.media-amazon.com/images/M/MV5BOWIzN2FhZDYtZGRhMS00ZGZjLTk0NDctZDM4NmJhZjg0NDc3XkEyXkFqcGc%40._V1_.jpg",
+    "colors": [],
+    "notes": "",
+    "startDate": "",
+    "finishDate": "",
+    "blocks": []
   }
 ]

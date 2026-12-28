@@ -1,14 +1,24 @@
-(b)log — minimal archive
+(b)log — site + private editor
 
-Upload the CONTENTS of this folder to the root of your existing GitHub Pages repository.
-Files: index.html, all.html, style.css, app.js, entries.json.
+PUBLIC SITE
+Upload only these files to the root of your GitHub Pages repository:
+index.html
+all.html
+entry.html
+style.css
+app.js
+entries.json
 
-The four sample posters load from image-host URLs. You can later replace any image URL
-with a path to your own uploaded image, such as images/my-cover.jpg.
+PRIVATE EDITOR
+Keep admin.html, admin.css, and admin.js on your Mac. Do NOT upload them to the public GitHub repository.
+To use the editor, open admin.html in a desktop browser. If the browser blocks loading entries.json when opening the file directly, start a local server from this folder:
+  python3 -m http.server 8000
+Then open:
+  http://localhost:8000/admin.html
 
-The site follows the visitor's device light/dark preference using prefers-color-scheme.
-Hover a poster to reveal its date when dateLabel is present.
-Only Blood Meridian currently has a date: December 27th 2026. The other three dates
-are blank until you provide them.
+The editor saves its working copy in this browser's local storage. Use Import entries.json to load the public data, and Export entries.json to download the updated public data when finished.
+Upload the exported entries.json to GitHub along with any image files you choose to store in the repository.
 
-To change/add dates, edit entries.json. Use YYYY-MM-DD for sorting newest-first.
+ENTRY DATA
+Each entry supports title, image, startDate, finishDate, dateLabel, and blocks.
+Blocks can be text, image, or color. Width and height accept CSS sizes such as 320px, 40%, or auto.
