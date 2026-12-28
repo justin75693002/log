@@ -1,29 +1,14 @@
-(b)log — minimal site rebuild
+(b)log — minimal archive
 
-FILES
-- index.html: minimal landing page
-- all.html: full archive grid
-- style.css: layout and appearance
-- app.js: reads entries.json and sorts newest first
-- entries.json: your entries
+Upload the CONTENTS of this folder to the root of your existing GitHub Pages repository.
+Files: index.html, all.html, style.css, app.js, entries.json.
 
-TO PUBLISH
-Upload the CONTENTS of this folder to the root of your existing GitHub repository,
-overwriting index.html if prompted. Keep the repository's existing Pages settings.
+The four sample posters load from image-host URLs. You can later replace any image URL
+with a path to your own uploaded image, such as images/my-cover.jpg.
 
-TO ADD A POSTER
-1. Add the cover image to a folder named images in the repository.
-2. Add an entry to entries.json:
-   {
-     "title": "Title (not displayed)",
-     "date": "2026-12-28",
-     "image": "images/cover-file.jpg"
-   }
-3. The newest date appears first. The title is only used for accessibility and is
-   not shown on the page.
+The site follows the visitor's device light/dark preference using prefers-color-scheme.
+Hover a poster to reveal its date when dateLabel is present.
+Only Blood Meridian currently has a date: December 27th 2026. The other three dates
+are blank until you provide them.
 
-The poster opens its image by default. You can add a "link" field if you want it
-to open a different URL.
-
-The homepage intentionally has no visible title, labels, navigation, description,
-or statistics. The browser tab title is blank too.
+To change/add dates, edit entries.json. Use YYYY-MM-DD for sorting newest-first.
