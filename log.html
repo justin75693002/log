@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>(b)log — log a title</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="log-page">
+<main class="log-wrap">
+  <section class="log-card" role="dialog" aria-labelledby="logAction">
+    <header class="log-dialog-head">
+      <h2 id="logAction" aria-hidden="true"></h2>
+      <button type="button" id="cancelLog" aria-label="Close logging form">×</button>
+    </header>
+    <div class="log-main">
+      <div class="log-poster">
+        <img id="logPoster" alt="">
+        <div class="heart-picker">
+          <button type="button" class="heart-current" id="heartCurrent" aria-label="Change heart status" aria-expanded="false">🤍</button>
+          <div class="heart-options" id="heartOptions" role="group" aria-label="Choose heart status" hidden>
+            <button type="button" class="heart-choice" data-heart="liked" aria-label="Loved it" title="Loved it">❤️</button>
+            <button type="button" class="heart-choice selected" data-heart="neutral" aria-label="Neutral" title="Neutral">🤍</button>
+            <button type="button" class="heart-choice" data-heart="disliked" aria-label="Didn't like it" title="Didn't like it">💔</button>
+          </div>
+        </div>
+      </div>
+      <div class="log-fields">
+        <div class="log-title-line"><h1 id="logTitle">Title</h1><span id="logYear"></span></div>
+        <div class="log-date-row">
+          <label class="check-label"><input id="logDateEnabled" type="checkbox" checked><span class="fake-check">✓</span><span id="dateLabel">Watched on</span></label>
+          <div class="date-control"><button type="button" id="dateButton" class="date-button" aria-haspopup="dialog" aria-expanded="false">31 Dec 2026</button><div class="calendar-popover" id="calendar" hidden></div></div>
+        </div>
+        <textarea id="logReview" class="log-review" placeholder="Add a review..." rows="5"></textarea>
+      </div>
+    </div>
+    <footer class="log-footer"><button type="button" class="save-log-button" id="saveLog">Save</button></footer>
+  </section>
+</main>
+<script src="site-data.js"></script>
+<script src="log.js"></script>
+</body>
+</html>

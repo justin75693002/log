@@ -1,18 +1,15 @@
-(b)log — public site and private visual editor
+(b)log — V23 alignment and interaction refinement
 
-PUBLIC FILES TO UPLOAD TO GITHUB:
-index.html, all.html, entry.html, style.css, app.js, entries.json
+This build continues from V22 and includes:
+- Logged-entry poster aligned to the first profile poster's exact grid position and permanent hover scale/shadow.
+- Logged-entry title and date aligned to the profile masthead typography and placement.
+- Profile creation date and logged-entry date use MM/DD/YYYY.
+- Profile poster hover labels include the release year when available.
+- Logged-entry date uses the same custom calendar popover as the initial logging screen, and closes when clicking outside.
+- Homepage wordmark remains visible while searching; its insertion indicator is reduced to match the typing caret.
+- Initial logging screen no longer displays the redundant "I watched..." heading.
+- Initial logging screen uses the same uninterrupted dark background as the rest of the site, with equal-sized heart choices.
 
-PRIVATE EDITOR FILES — KEEP THESE ON YOUR MAC, DO NOT UPLOAD:
-admin.html, admin-archive.html, admin-entry.html, editor.css, editor-home.js, editor-entry.js, Open-Editor.command
+Open index.html for the public homepage. The project remains a local-first static prototype.
 
-To use the editor:
-1. Keep all files together in one folder on your Mac.
-2. Double-click Open-Editor.command (approve opening if macOS asks).
-3. Open http://localhost:8000/admin.html
-4. Hover a poster and click Edit to quickly change its finish date.
-5. Click a poster to open its canvas editor. Add text, images, or color blocks. Drag blocks to move them; drag the small bottom-right handle to resize.
-6. Press Save. On the editor home page, use Save / Export to download entries.json.
-7. Upload the exported entries.json to the GitHub repository and commit to main.
-
-The private editor stores its working copy in this browser's local storage. Keep the original entries.json as a backup.
+V24 focused logged-page adjustment (Dec 31, 2026): the logged-entry poster is vertically centered on the same profile poster centerline (including mobile), and the review text box has been removed from the logged-entry page. Existing saved review text is preserved when updating a log. No other page behavior was intentionally changed.
