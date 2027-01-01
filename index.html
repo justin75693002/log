@@ -1,3 +1,54 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title></title><link rel="stylesheet" href="style.css"></head>
-<body class="home"><main class="home-stage"><section class="recent" id="recent" aria-label="Recent entries"></section><a class="east" href="all.html" aria-label="All entries"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a></main><script src="app.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#15202b">
+  <title>(b)log — keep what moves you</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="search-page">
+  <header class="site-nav home-nav">
+    <span class="nav-spacer" aria-hidden="true"></span>
+    <nav aria-label="Your pages">
+      <a href="wishlist.html">wishlist <span id="navWishCount">0</span></a>
+      <a class="home-profile-link" href="profile.html">(justin)</a>
+    </nav>
+  </header>
+  <main class="search-shell">
+    <div class="search-box">
+      <a class="search-wordmark" href="index.html" aria-label="(b)log home">(b)log</a>
+      <input id="mediaSearch" type="search" placeholder="(b)log" autocomplete="off" autofocus aria-label="Search films, games, books, and albums">
+    </div>
+    <div class="search-tools" id="searchTools" hidden>
+      <div class="type-filters" role="group" aria-label="Filter search results">
+        <button data-filter="movie" aria-pressed="false">film</button>
+        <button data-filter="game" aria-pressed="false">game</button>
+        <button data-filter="book" aria-pressed="false">book</button>
+        <button data-filter="album" aria-pressed="false">album</button>
+      </div>
+      <span id="resultCount" class="result-count"></span>
+    </div>
+    <section id="searchResults" class="search-results" aria-live="polite"></section>
+  </main>
+  <div class="modal-backdrop" id="itemModal" hidden>
+    <section class="item-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-art"><img id="modalImage" alt=""></div>
+      <div class="modal-copy">
+        <div class="eyebrow" id="modalType">FILM</div>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-sub" id="modalSubtitle">What would you like to do with this?</p>
+        <div class="modal-actions">
+          <button class="primary-button" id="logButton">＋ log it</button>
+          <button class="secondary-button" id="wishButton">♡ add to wishlist</button>
+        </div>
+        <div class="modal-feedback" id="modalFeedback" aria-live="polite"></div>
+      </div>
+    </section>
+  </div>
+  <script src="site-data.js"></script>
+  <script src="new-entry.js"></script>
+</body>
+</html>
